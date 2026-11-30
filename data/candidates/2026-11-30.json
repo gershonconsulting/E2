@@ -1,0 +1,14 @@
+[
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-11-25",
+  "company": "Newton's Tree Inc.",
+  "hq_city": "Crawley",
+  "hq_country": "GB",
+  "us_entity_state": "CO",
+  "entity_type": "FPC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268440362",
+  "signal": "Registered a FPC in Colorado, formed in DE"
+ }
+]
