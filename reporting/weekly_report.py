@@ -21,6 +21,7 @@ import html
 import json
 import os
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from collections import Counter
@@ -254,22 +255,27 @@ def send_resend(r):
 
 RELAY_URL = os.environ.get("RELAY_URL", "https://report.gershoncrm.com/api/relay-email")
 RELAY_AUDIENCE = "https://report.gershoncrm.com"
+# Cloudflare blocks the default "Python-urllib" user agent (403), so send a named one.
+UA = "GershonE2WeeklyReport/1.0 (+https://github.com/gershonconsulting/E2)"
 
 
 def send_relay(r):
     """Send through Report by Gershon.AI with GitHub's OIDC token (repo + main branch checked there)."""
     treq = urllib.request.Request(
         os.environ["ACTIONS_ID_TOKEN_REQUEST_URL"] + "&audience=" + urllib.parse.quote(RELAY_AUDIENCE, safe=""),
-        headers={"Authorization": "bearer " + os.environ["ACTIONS_ID_TOKEN_REQUEST_TOKEN"]})
+        headers={"Authorization": "bearer " + os.environ["ACTIONS_ID_TOKEN_REQUEST_TOKEN"], "User-Agent": UA})
     with urllib.request.urlopen(treq, timeout=30) as t:
         token = json.load(t)["value"]
     payload = json.dumps({"subject": r["subject"], "html": r["html"], "text": r["text"],
                           "sender_name": REPORT_FROM.split("<")[0].strip() or "GC E2 Weekly",
                           "idempotency_key": r["idem"]}).encode()
     req = urllib.request.Request(RELAY_URL, data=payload, method="POST", headers={
-        "Authorization": f"Bearer {token}", "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        print("Relay:", resp.status, resp.read().decode())
+        "Authorization": f"Bearer {token}", "Content-Type": "application/json", "User-Agent": UA})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            print("Relay:", resp.status, resp.read().decode())
+    except urllib.error.HTTPError as e:
+        sys.exit(f"Relay failed: HTTP {e.code} {e.read().decode(errors='replace')[:500]}")
 
 if __name__ == "__main__":
     main()
