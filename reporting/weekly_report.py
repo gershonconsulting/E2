@@ -7,7 +7,8 @@ builds a 7-day report and emails it via Resend.
 
 Env:
   STREAK_API_KEY   Streak API key (Gmail > Streak > Settings > API key)
-  RESEND_API_KEY   Resend key with sending access for gershon.ai
+  RESEND_API_KEY   optional. Without it, inside GitHub Actions the email is relayed through
+                   report.gershoncrm.com/api/relay-email using GitHub's OIDC token (no secret needed)
   REPORT_TO        default report@gershonconsulting.com (comma-separated allowed)
   REPORT_FROM      default "GC E2 Weekly <reports@gershon.ai>"
   DAYS             window length, default 7 (the DAYS full days ending yesterday, New York)
@@ -20,6 +21,7 @@ import html
 import json
 import os
 import sys
+import urllib.parse
 import urllib.request
 from collections import Counter
 from datetime import datetime, timedelta, timezone
@@ -195,8 +197,10 @@ def build_report(pipe, boxes, now, health, comments_fn=None):
                 f"- {r['name']} ({r['country']}) — {r['stage']}" for r in sorted(week, key=lambda r: r["created"]))
             + "\n\nProblems:\n" + ("\n".join(problems) or "None") + f"\n\n{health}\n"
             + f"\nTask #{TASK_NUMBER}\n")
-    subject = (f"[{TASK_NUMBER}] E2 weekly report — {now.astimezone(ET).strftime('%b %-d')}: "
-               f"{kpi['new']} new companies, {kpi['intros']} intros, {kpi['replies']} replies")
+    # Subject standard 2026-12-01: TOOL by Gershon.AI - CLIENT - What - Major elements ("⚠ " first on problems)
+    warn = "⚠ " if problems else ""
+    subject = (f"Campaigns by Gershon.AI - Gershon Consulting - E2 weekly report {now.astimezone(ET).strftime('%b %-d')} - "
+               f"{warn}{kpi['new']} new companies · {kpi['intros']} intros · {kpi['replies']} replies")
     idem = f"e2-weekly-{TASK_NUMBER}-{now.astimezone(ET).strftime('%Y-%m-%d')}"
     return {"kpi": kpi, "subject": subject, "html": body, "text": text, "idem": idem,
             "problems": problems, "rows": rows, "week": week}
@@ -227,12 +231,19 @@ def main():
     print(text)
     if DRY_RUN:
         return
-    if not RESEND_KEY:
-        sys.exit("RESEND_API_KEY missing")
+    if RESEND_KEY:
+        send_resend(r)
+    elif os.environ.get("ACTIONS_ID_TOKEN_REQUEST_URL"):
+        send_relay(r)
+    else:
+        sys.exit("No RESEND_API_KEY and not in GitHub Actions (OIDC): cannot send")
+
+
+def send_resend(r):
     payload = json.dumps({
         "from": REPORT_FROM, "to": REPORT_TO,
         "subject": r["subject"],
-        "html": body, "text": text,
+        "html": r["html"], "text": r["text"],
     }).encode()
     req = urllib.request.Request("https://api.resend.com/emails", data=payload, method="POST", headers={
         "Authorization": f"Bearer {RESEND_KEY}", "Content-Type": "application/json",
@@ -240,6 +251,25 @@ def main():
     with urllib.request.urlopen(req, timeout=60) as resp:
         print("Resend:", resp.status, resp.read().decode())
 
+
+RELAY_URL = os.environ.get("RELAY_URL", "https://report.gershoncrm.com/api/relay-email")
+RELAY_AUDIENCE = "https://report.gershoncrm.com"
+
+
+def send_relay(r):
+    """Send through Report by Gershon.AI with GitHub's OIDC token (repo + main branch checked there)."""
+    treq = urllib.request.Request(
+        os.environ["ACTIONS_ID_TOKEN_REQUEST_URL"] + "&audience=" + urllib.parse.quote(RELAY_AUDIENCE, safe=""),
+        headers={"Authorization": "bearer " + os.environ["ACTIONS_ID_TOKEN_REQUEST_TOKEN"]})
+    with urllib.request.urlopen(treq, timeout=30) as t:
+        token = json.load(t)["value"]
+    payload = json.dumps({"subject": r["subject"], "html": r["html"], "text": r["text"],
+                          "sender_name": REPORT_FROM.split("<")[0].strip() or "GC E2 Weekly",
+                          "idempotency_key": r["idem"]}).encode()
+    req = urllib.request.Request(RELAY_URL, data=payload, method="POST", headers={
+        "Authorization": f"Bearer {token}", "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        print("Relay:", resp.status, resp.read().decode())
 
 if __name__ == "__main__":
     main()

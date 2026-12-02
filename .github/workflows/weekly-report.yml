@@ -1,0 +1,34 @@
+name: E2 weekly report (replaces task #30)
+
+# Builds the E2 / CC01 weekly report from Streak and emails it to report@gershonconsulting.com.
+# The email goes through report.gershoncrm.com (its Resend key), signed with GitHub's OIDC token,
+# so this repo needs only STREAK_API_KEY.
+
+on:
+  schedule:
+    - cron: "23 12 * * 1"   # Monday 07:23 New York (EST)
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "1 = build only, do not send"
+        default: "0"
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build and send
+        env:
+          STREAK_API_KEY: ${{ secrets.STREAK_API_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          DRY_RUN: ${{ github.event.inputs.dry == '1' && '1' || '' }}
+        run: python3 reporting/weekly_report.py
