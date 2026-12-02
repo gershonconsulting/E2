@@ -66,3 +66,26 @@ def test_problems_flag_target_and_health():
 def test_recipient_defaults():
     assert w.REPORT_TO == ["report@gershonconsulting.com"]
     assert "reports@gershon.ai" in w.REPORT_FROM
+
+CPIPE = {
+    "stageOrder": ["5001", "5002", "5003", "5004", "5006"],
+    "stages": {"5001": {"name": "1. Contacted"}, "5002": {"name": "2. Responded"}, "5003": {"name": "3. Call Scheduled"},
+               "5004": {"name": "4. Pitched"}, "5006": {"name": "5. Recycled"}},
+    "fields": [{"key": "1002", "dropdownSettings": {"items": [{"key": 9212, "name": "CC01"}, {"key": 9214, "name": "CC10"}]}},
+               {"key": "1015", "dropdownSettings": {"items": [{"key": 9010, "name": "France"}]}}],
+}
+
+def cbox(key, created, stage, origin=9212, recv=None):
+    return {"boxKey": key, "name": key, "stageKey": stage, "creationTimestamp": ms(created),
+            "lastEmailReceivedTimestamp": ms(recv) if recv else None,
+            "fields": {"1002": origin, "1015": 9010}}
+
+def test_gc_campaigns_cc01_counted():
+    camp = [cbox("x", D(16), "5001"), cbox("y", D(18), "5003", recv=D(19)), cbox("z", D(18), "5001", origin=9214)]
+    r = w.build_report(PIPE, [box("a", D(17), "5002")], NOW, "✅ ok", campaigns=(CPIPE, camp))
+    k = r["kpi"]
+    assert k["new"] == 3                 # a (GC Pipeline) + x, y (GC Campaigns); z is CC10
+    assert k["intros"] == 3              # GC Campaigns "1. Contacted" = intro sent
+    assert k["linkedin_only"] == 0
+    assert k["replies"] == 1 and k["scheduled"] == 1
+    assert "France" in r["html"]
