@@ -31,7 +31,8 @@ def test_period_ends_yesterday_et():
 
 def test_subject_idempotency_and_task_number():
     r = w.build_report(PIPE, [], NOW, "✅ ok")
-    assert r["subject"] == "[30] E2 weekly report — Nov 23: 0 new companies, 0 intros, 0 replies"
+    assert r["subject"].startswith("Campaigns by Gershon.AI - Gershon Consulting - E2 weekly report Nov 23 - ")
+    assert r["subject"].endswith("0 new companies · 0 intros · 0 replies")
     assert r["idem"] == "e2-weekly-30-2026-11-23"
     assert "Task #30" in r["html"] and "Task #30" in r["text"]
 
