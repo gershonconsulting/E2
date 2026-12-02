@@ -12,6 +12,9 @@ on:
       dry:
         description: "1 = build only, do not send"
         default: "0"
+      resend_tag:
+        description: "Optional: any word, to send a corrected report again the same day"
+        default: ""
 
 permissions:
   id-token: write
@@ -31,4 +34,5 @@ jobs:
           STREAK_API_KEY: ${{ secrets.STREAK_API_KEY }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           DRY_RUN: ${{ github.event.inputs.dry == '1' && '1' || '' }}
+          RESEND_TAG: ${{ github.event.inputs.resend_tag }}
         run: python3 reporting/weekly_report.py

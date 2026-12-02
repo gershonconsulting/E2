@@ -250,6 +250,10 @@ def main():
     cpipe = streak(f"/v1/pipelines/{GC_CAMPAIGNS_KEY}")
     cboxes = streak(f"/v1/pipelines/{GC_CAMPAIGNS_KEY}/boxes")
     r = build_report(pipe, boxes, now, collector_health(), bounced_comment, campaigns=(cpipe, cboxes))
+    # RESEND_TAG (workflow input) lets a corrected report go out the same day despite the anti-duplicate key.
+    tag = "".join(ch for ch in os.environ.get("RESEND_TAG", "") if ch.isalnum() or ch in "-_")[:40]
+    if tag:
+        r["idem"] += "-" + tag
     kpi, body, text = r["kpi"], r["html"], r["text"]
 
     out = Path("out"); out.mkdir(exist_ok=True)
