@@ -84,22 +84,33 @@ def report_period(now):
     return start_et.astimezone(timezone.utc), today_et.astimezone(timezone.utc), start_et.date()
 
 
-def build_report(pipe, boxes, now, health, comments_fn=None):
-    """Pure report builder (no network). Returns dict(kpi, subject, html, text, ...)."""
-    start, end, first_day = report_period(now)
+# Since 2026-11-02 task #08 files CC01 boxes in the "GC Campaigns" pipeline (Origin field 1002,
+# option 9212 "CC01"); older CC01 boxes stay in "GC Pipeline" (Origin 1003, option 9230). Both are read,
+# as report.gershoncrm.com does. In GC Campaigns, stage 5001 is "1. Contacted" (the intro went out).
+GC_CAMPAIGNS_KEY = ("agxzfm1haWxmb29nYWVyPAsSDE9yZ2FuaXphdGlvbiIVZ2Vyc2hvbmNvbnN1bHRpbmcuY29tDAsSCFdvcmtmbG93"
+                    "GICAlZSi8K8JDA")
+SOURCES = [
+    {"pipeline": "GC Pipeline", "origin_field": ORIGIN_FIELD, "option": CAMPAIGN_OPTION_KEY, "country_field": COUNTRY_FIELD,
+     "scheduled_stage": SCHEDULED_STAGE, "not_contacted_stage": "5001"},
+    {"pipeline": "GC Campaigns", "origin_field": "1002", "option": "9212", "country_field": "1015",
+     "scheduled_stage": "5003", "not_contacted_stage": None},
+]
+
+
+def _rows(pipe, boxes, src, comments_fn):
     stage_order = pipe.get("stageOrder") or list((pipe.get("stages") or {}).keys())
     stages = {k: v.get("name", k) for k, v in (pipe.get("stages") or {}).items()}
     origin_opts, country_opts = {}, {}
     for f in pipe.get("fields", []):
         items = (f.get("dropdownSettings") or {}).get("items", [])
-        if f.get("key") == ORIGIN_FIELD:
+        if f.get("key") == src["origin_field"]:
             origin_opts = {str(i["key"]): i["name"] for i in items}
-        if f.get("key") == COUNTRY_FIELD:
+        if f.get("key") == src["country_field"]:
             country_opts = {str(i["key"]): i["name"] for i in items}
-    cc_keys = {k for k, n in origin_opts.items() if n.strip().upper() == CAMPAIGN} | {CAMPAIGN_OPTION_KEY, CAMPAIGN}
-    cc = [b for b in boxes if str((b.get("fields") or {}).get(ORIGIN_FIELD, "")) in cc_keys]
-    sched_idx = stage_order.index(SCHEDULED_STAGE) if SCHEDULED_STAGE in stage_order else None
-
+    cc_keys = {k for k, n in origin_opts.items() if n.strip().upper() == CAMPAIGN} | {src["option"], CAMPAIGN}
+    cc = [b for b in boxes if str((b.get("fields") or {}).get(src["origin_field"], "")) in cc_keys]
+    sched_stage = src["scheduled_stage"]
+    sched_idx = stage_order.index(sched_stage) if sched_stage in stage_order else None
     rows = []
     for b in cc:
         created = ts(b.get("creationTimestamp"))
@@ -108,9 +119,9 @@ def build_report(pipe, boxes, now, health, comments_fn=None):
         stage = stages.get(b.get("stageKey"), b.get("stageKey"))
         bounced = bool(comments_fn and comments_fn(b))
         replied = bool(recv and created and recv > created and not bounced)
-        country = (b.get("fields") or {}).get(COUNTRY_FIELD, "")
+        country = (b.get("fields") or {}).get(src["country_field"], "")
         sk = b.get("stageKey")
-        # "Calls scheduled" = CC01 boxes in 3. Scheduled or later (task #30 rule)
+        # "Calls scheduled" = CC01 boxes in the scheduled stage or later (task #30 rule)
         is_sched = sched_idx is not None and sk in stage_order and stage_order.index(sk) >= sched_idx
         if sched_idx is None:
             is_sched = "schedul" in str(stage).lower()
@@ -119,10 +130,22 @@ def build_report(pipe, boxes, now, health, comments_fn=None):
             "stage_key": sk, "created": created, "sent": sent, "recv": recv,
             "replied": replied, "bounced": bounced, "scheduled": is_sched,
             "country": country_opts.get(str(country), str(country or "")),
+            "contacted": src["not_contacted_stage"] is None or sk != src["not_contacted_stage"],
+            "pipeline": src["pipeline"],
         })
+    return rows
+
+
+def build_report(pipe, boxes, now, health, comments_fn=None, campaigns=None):
+    """Pure report builder (no network). Returns dict(kpi, subject, html, text, ...).
+    pipe/boxes = GC Pipeline; campaigns = optional (pipe, boxes) of GC Campaigns."""
+    start, end, first_day = report_period(now)
+    rows = _rows(pipe, boxes, SOURCES[0], comments_fn)
+    if campaigns:
+        rows += _rows(campaigns[0], campaigns[1], SOURCES[1], comments_fn)
 
     week = [r for r in rows if r["created"] and start <= r["created"] < end]
-    contacted = lambda r: r["stage_key"] != "5001"
+    contacted = lambda r: r["contacted"]
     kpi = {
         "new": len(week),
         "intros": sum(1 for r in week if contacted(r)),
@@ -190,7 +213,7 @@ def build_report(pipe, boxes, now, health, comments_fn=None):
 <h3>All CC01 leads by stage ({len(rows)} total)</h3><ul>{stage_html or "<li>none</li>"}</ul>
 <h3>Problems</h3><ul>{problems_html}</ul>
 <h3>Sources</h3><p>{e(health)}</p>
-<p style="font-size:11px;color:#4a5a55;margin-top:20px">Task #{e(TASK_NUMBER)} · E2 app (github.com/gershonconsulting/E2, reporting/weekly_report.py) · data: Streak GC Pipeline. Replies = an email received on the box after it was created, excluding bounces.</p>
+<p style="font-size:11px;color:#4a5a55;margin-top:20px">Task #{e(TASK_NUMBER)} · E2 app (github.com/gershonconsulting/E2, reporting/weekly_report.py) · data: Streak GC Campaigns (CC01 since Nov 2026) + GC Pipeline (older CC01). Replies = an email received on the box after it was created, excluding bounces.</p>
 </div></body></html>"""
     text = (f"E2 weekly report — {period}\nNew companies: {kpi['new']} / {target}\nIntros sent: {kpi['intros']}\n"
             f"Replies: {kpi['replies']}\nCalls scheduled: {kpi['scheduled']}\nBounces: {kpi['bounces']}\n"
@@ -224,7 +247,9 @@ def main():
     now = datetime.now(timezone.utc)
     pipe = streak(f"/v1/pipelines/{PIPELINE_KEY}")
     boxes = streak(f"/v1/pipelines/{PIPELINE_KEY}/boxes")
-    r = build_report(pipe, boxes, now, collector_health(), bounced_comment)
+    cpipe = streak(f"/v1/pipelines/{GC_CAMPAIGNS_KEY}")
+    cboxes = streak(f"/v1/pipelines/{GC_CAMPAIGNS_KEY}/boxes")
+    r = build_report(pipe, boxes, now, collector_health(), bounced_comment, campaigns=(cpipe, cboxes))
     kpi, body, text = r["kpi"], r["html"], r["text"]
 
     out = Path("out"); out.mkdir(exist_ok=True)
