@@ -1,0 +1,376 @@
+[
+ {
+  "source": "Florida Sunbiz",
+  "signal_date": "2026-12-01",
+  "company": "MAGNOLIA INTERNATIONAL, INC.",
+  "hq_city": "Tegucigalpa",
+  "hq_country": "HN",
+  "us_entity_state": "FL",
+  "entity_type": "DOMP",
+  "people": [
+   {
+    "name": "ZACAPA              JESUS",
+    "roles": [
+     "PD"
+    ]
+   },
+   {
+    "name": "ZACAPA              JEFFREY",
+    "roles": [
+     "VPD"
+    ]
+   }
+  ],
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=P26000055202",
+  "signal": "New Florida filing by a company based or formed in HN"
+ },
+ {
+  "source": "Florida Sunbiz",
+  "signal_date": "2026-12-01",
+  "company": "METLIFE EUROPE SERVICES LIMITED COMPANY",
+  "hq_city": "Dublin, D02 Hc80, Ireland",
+  "hq_country": "IRELAND",
+  "us_entity_state": "FL",
+  "entity_type": "FORP",
+  "people": [
+   {
+    "name": "NEALE               DEBORAH",
+    "roles": [
+     "CD"
+    ]
+   },
+   {
+    "name": "GIBBONS             WAYNE",
+    "roles": [
+     "D"
+    ]
+   },
+   {
+    "name": "CLEGG               LYNNE         A",
+    "roles": [
+     "D"
+    ]
+   },
+   {
+    "name": "CONROY              JACQUELINE",
+    "roles": [
+     "S"
+    ]
+   }
+  ],
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=F26000007362",
+  "signal": "New Florida filing by a company based or formed in IRELAND"
+ },
+ {
+  "source": "Florida Sunbiz",
+  "signal_date": "2026-12-01",
+  "company": "INVESTISSEMENTS C. ET A. INC.",
+  "hq_city": "St. Petersburg",
+  "hq_country": "CANADA",
+  "us_entity_state": "FL",
+  "entity_type": "FORP",
+  "people": [
+   {
+    "name": "LATELLA             CARMINE",
+    "roles": [
+     "D"
+    ]
+   },
+   {
+    "name": "LATELLA             AURELIO",
+    "roles": [
+     "D"
+    ]
+   }
+  ],
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=F26000007363",
+  "signal": "New Florida filing by a company based or formed in CANADA"
+ },
+ {
+  "source": "Florida Sunbiz",
+  "signal_date": "2026-12-01",
+  "company": "C. & A. FLORIDA LP",
+  "hq_city": "St. Petersburg",
+  "hq_country": "CANADA",
+  "us_entity_state": "FL",
+  "entity_type": "DOMLP",
+  "people": [
+   {
+    "name": "INVESTISSEMENTS C. ET A. INC.",
+    "roles": [
+     ""
+    ]
+   }
+  ],
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=A26000000547",
+  "signal": "New Florida filing by a company based or formed in CANADA"
+ },
+ {
+  "source": "Florida Sunbiz",
+  "signal_date": "2026-12-01",
+  "company": "INKA CERO 369 LLC",
+  "hq_city": "Barcelona Spain",
+  "hq_country": "SPAIN",
+  "us_entity_state": "FL",
+  "entity_type": "FLAL",
+  "people": [
+   {
+    "name": "CAMI MATESANZ       JOSE MARIA",
+    "roles": [
+     "MGR"
+    ]
+   }
+  ],
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=L26000589628",
+  "signal": "New Florida filing by a company based or formed in SPAIN"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-02",
+  "company": "MICROMEM TECHNOLOGIES INC",
+  "hq_city": "Toronto",
+  "hq_country": "Canada",
+  "us_entity_state": "ONTARIO, CANADA",
+  "year_of_inc": "",
+  "industry": "Other Technology",
+  "revenue_range": "No Revenues",
+  "offering_usd": "105005",
+  "sold_usd": "35000",
+  "first_sale": "2026-11-24",
+  "phone": "416-364-6513",
+  "people": [
+   {
+    "name": "Joseph Fuda",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Alex Dey",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Oliver Nepomuceno",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Dan Amadori",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1085921/000215192126000010/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-02",
+  "company": "ROCKET DOCTOR AI INC.",
+  "hq_city": "Vancouver",
+  "hq_country": "Canada",
+  "us_entity_state": "BRITISH COLUMBIA, CANADA",
+  "year_of_inc": "",
+  "industry": "Other Technology",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "3264707",
+  "sold_usd": "1500000",
+  "first_sale": "2026-11-27",
+  "phone": "7786685980",
+  "people": [
+   {
+    "name": "Essam Hamza",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": "Chief Executive Officer"
+   },
+   {
+    "name": "Richard Atkins",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": "Chief Operating Officer"
+   },
+   {
+    "name": "Kevin Peterson",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": "Chief Medical Officer"
+   },
+   {
+    "name": "Christopher Cherry",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": "Interim Chief Financial Officer"
+   },
+   {
+    "name": "Sean Clifford",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Andrew Zimmerman",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Kelly Pladson",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": "Corporate Secretary"
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1997846/000206075526000073/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-01",
+  "company": "Batou XYZ Inc",
+  "hq_city": "Barcelona",
+  "hq_country": "Spain",
+  "us_entity_state": "DELAWARE",
+  "year_of_inc": "2022",
+  "industry": "Other Technology",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "7195740",
+  "sold_usd": "7195740",
+  "first_sale": "2026-07-08",
+  "phone": "34639417041",
+  "people": [
+   {
+    "name": "Pol Luna",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Oriol Roig",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Oscar Cuatrecasas",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Jordi Vidal",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Alberto Cresto",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2139191/000213919126000004/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-01",
+  "company": "GreyHaven Labs Inc.",
+  "hq_city": "Montreal",
+  "hq_country": "Canada",
+  "us_entity_state": "CANADA (FEDERAL LEVEL)",
+  "year_of_inc": "2025",
+  "industry": "Other",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "2467000",
+  "sold_usd": "2467000",
+  "first_sale": "2026-11-06",
+  "phone": "917-933-3760",
+  "people": [
+   {
+    "name": "Adiran Max Pelletier-McCrea",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2167644/000216764426000001/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-11-30",
+  "company": "APOLLO LIGHTING SOLUTIONS INC.",
+  "hq_city": "Calgary",
+  "hq_country": "CA",
+  "us_entity_state": "CO",
+  "entity_type": "FPC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268454423",
+  "signal": "Registered a FPC in Colorado, formed in DE"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-11-30",
+  "company": "Dorian Fund I Pagosa Springs LLC",
+  "hq_city": "Mississauga",
+  "hq_country": "CA",
+  "us_entity_state": "CO",
+  "entity_type": "DLLC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268455835",
+  "signal": "Registered a DLLC in Colorado, formed in CO"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-01",
+  "company": "WBCO Reunion LLC",
+  "hq_city": "Langley",
+  "hq_country": "CA",
+  "us_entity_state": "CO",
+  "entity_type": "FLLC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268459347",
+  "signal": "Registered a FLLC in Colorado, formed in DE"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-01",
+  "company": "Black Canyon Reinsurance Company, LTD.",
+  "hq_city": "Montrose",
+  "hq_country": "Turks and Caicos",
+  "us_entity_state": "CO",
+  "entity_type": "FLP",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268466325",
+  "signal": "Registered a FLP in Colorado, formed in Turks and Caicos"
+ }
+]
