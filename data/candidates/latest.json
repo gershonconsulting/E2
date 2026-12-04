@@ -1,128 +1,76 @@
 [
  {
   "source": "Florida Sunbiz",
-  "signal_date": "2026-12-01",
-  "company": "MAGNOLIA INTERNATIONAL, INC.",
-  "hq_city": "Tegucigalpa",
-  "hq_country": "HN",
+  "signal_date": "2026-12-03",
+  "company": "PLAY TECH AI INC.",
+  "hq_city": "Southampton",
+  "hq_country": "UK",
   "us_entity_state": "FL",
   "entity_type": "DOMP",
   "people": [
    {
-    "name": "ZACAPA              JESUS",
+    "name": "CLARKE              PAUL",
     "roles": [
-     "PD"
+     "P"
     ]
    },
    {
-    "name": "ZACAPA              JEFFREY",
-    "roles": [
-     "VPD"
-    ]
-   }
-  ],
-  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=P26000055202",
-  "signal": "New Florida filing by a company based or formed in HN"
- },
- {
-  "source": "Florida Sunbiz",
-  "signal_date": "2026-12-01",
-  "company": "METLIFE EUROPE SERVICES LIMITED COMPANY",
-  "hq_city": "Dublin, D02 Hc80, Ireland",
-  "hq_country": "IRELAND",
-  "us_entity_state": "FL",
-  "entity_type": "FORP",
-  "people": [
-   {
-    "name": "NEALE               DEBORAH",
-    "roles": [
-     "CD"
-    ]
-   },
-   {
-    "name": "GIBBONS             WAYNE",
+    "name": "MOODY               JORDAN",
     "roles": [
      "D"
     ]
    },
    {
-    "name": "CLEGG               LYNNE         A",
+    "name": "WILHELMSSON         CARL-MIKAEL",
     "roles": [
      "D"
     ]
+   }
+  ],
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=P26000055668",
+  "signal": "New Florida filing by a company based or formed in UK"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-03",
+  "company": "DATAMIND AUDIO LTD",
+  "hq_city": "Strathcarron",
+  "hq_country": "United Kingdom",
+  "us_entity_state": "UNITED KINGDOM",
+  "year_of_inc": "2022",
+  "industry": "Other Technology",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "100000",
+  "sold_usd": "100000",
+  "first_sale": "2026-10-05",
+  "phone": "7701 082195",
+  "people": [
+   {
+    "name": "Catherine Stewart",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": ""
    },
    {
-    "name": "CONROY              JACQUELINE",
+    "name": "Benjamin Cantil",
     "roles": [
-     "S"
-    ]
-   }
-  ],
-  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=F26000007362",
-  "signal": "New Florida filing by a company based or formed in IRELAND"
- },
- {
-  "source": "Florida Sunbiz",
-  "signal_date": "2026-12-01",
-  "company": "INVESTISSEMENTS C. ET A. INC.",
-  "hq_city": "St. Petersburg",
-  "hq_country": "CANADA",
-  "us_entity_state": "FL",
-  "entity_type": "FORP",
-  "people": [
-   {
-    "name": "LATELLA             CARMINE",
-    "roles": [
-     "D"
-    ]
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": ""
    },
    {
-    "name": "LATELLA             AURELIO",
+    "name": "Alexander Moore",
     "roles": [
-     "D"
-    ]
+     "Executive Officer"
+    ],
+    "clarification": ""
    }
   ],
-  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=F26000007363",
-  "signal": "New Florida filing by a company based or formed in CANADA"
- },
- {
-  "source": "Florida Sunbiz",
-  "signal_date": "2026-12-01",
-  "company": "C. & A. FLORIDA LP",
-  "hq_city": "St. Petersburg",
-  "hq_country": "CANADA",
-  "us_entity_state": "FL",
-  "entity_type": "DOMLP",
-  "people": [
-   {
-    "name": "INVESTISSEMENTS C. ET A. INC.",
-    "roles": [
-     ""
-    ]
-   }
-  ],
-  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=A26000000547",
-  "signal": "New Florida filing by a company based or formed in CANADA"
- },
- {
-  "source": "Florida Sunbiz",
-  "signal_date": "2026-12-01",
-  "company": "INKA CERO 369 LLC",
-  "hq_city": "Barcelona Spain",
-  "hq_country": "SPAIN",
-  "us_entity_state": "FL",
-  "entity_type": "FLAL",
-  "people": [
-   {
-    "name": "CAMI MATESANZ       JOSE MARIA",
-    "roles": [
-     "MGR"
-    ]
-   }
-  ],
-  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=L26000589628",
-  "signal": "New Florida filing by a company based or formed in SPAIN"
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2167598/000216759826000001/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
  },
  {
   "source": "SEC Form D",
@@ -244,88 +192,6 @@
   "signal": "Filed SEC Form D for its US entity (raising from US investors)"
  },
  {
-  "source": "SEC Form D",
-  "signal_date": "2026-12-01",
-  "company": "Batou XYZ Inc",
-  "hq_city": "Barcelona",
-  "hq_country": "Spain",
-  "us_entity_state": "DELAWARE",
-  "year_of_inc": "2022",
-  "industry": "Other Technology",
-  "revenue_range": "Decline to Disclose",
-  "offering_usd": "7195740",
-  "sold_usd": "7195740",
-  "first_sale": "2026-07-08",
-  "phone": "34639417041",
-  "people": [
-   {
-    "name": "Pol Luna",
-    "roles": [
-     "Executive Officer",
-     "Director"
-    ],
-    "clarification": ""
-   },
-   {
-    "name": "Oriol Roig",
-    "roles": [
-     "Director"
-    ],
-    "clarification": ""
-   },
-   {
-    "name": "Oscar Cuatrecasas",
-    "roles": [
-     "Director"
-    ],
-    "clarification": ""
-   },
-   {
-    "name": "Jordi Vidal",
-    "roles": [
-     "Director"
-    ],
-    "clarification": ""
-   },
-   {
-    "name": "Alberto Cresto",
-    "roles": [
-     "Director"
-    ],
-    "clarification": ""
-   }
-  ],
-  "filing_url": "https://www.sec.gov/Archives/edgar/data/2139191/000213919126000004/",
-  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
- },
- {
-  "source": "SEC Form D",
-  "signal_date": "2026-12-01",
-  "company": "GreyHaven Labs Inc.",
-  "hq_city": "Montreal",
-  "hq_country": "Canada",
-  "us_entity_state": "CANADA (FEDERAL LEVEL)",
-  "year_of_inc": "2025",
-  "industry": "Other",
-  "revenue_range": "Decline to Disclose",
-  "offering_usd": "2467000",
-  "sold_usd": "2467000",
-  "first_sale": "2026-11-06",
-  "phone": "917-933-3760",
-  "people": [
-   {
-    "name": "Adiran Max Pelletier-McCrea",
-    "roles": [
-     "Executive Officer",
-     "Director"
-    ],
-    "clarification": ""
-   }
-  ],
-  "filing_url": "https://www.sec.gov/Archives/edgar/data/2167644/000216764426000001/",
-  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
- },
- {
   "source": "Colorado business registry",
   "signal_date": "2026-11-30",
   "company": "APOLLO LIGHTING SOLUTIONS INC.",
@@ -372,5 +238,17 @@
   "people": [],
   "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268466325",
   "signal": "Registered a FLP in Colorado, formed in Turks and Caicos"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-03",
+  "company": "GR Buildings LLC",
+  "hq_city": "Westcliffe",
+  "hq_country": "Colorado",
+  "us_entity_state": "CO",
+  "entity_type": "FLLC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268475859",
+  "signal": "Registered a FLLC in Colorado, formed in Colorado"
  }
 ]
