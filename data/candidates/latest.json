@@ -1,6 +1,25 @@
 [
  {
   "source": "Florida Sunbiz",
+  "signal_date": "2026-12-04",
+  "company": "ALDRAA UNITED CORPORATION",
+  "hq_city": "Las Palmas De Gran Canaria",
+  "hq_country": "ES",
+  "us_entity_state": "FL",
+  "entity_type": "DOMP",
+  "people": [
+   {
+    "name": "SANTANA LOPEZ       ANA",
+    "roles": [
+     "PDST"
+    ]
+   }
+  ],
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=P26000055983",
+  "signal": "New Florida filing by a company based or formed in ES"
+ },
+ {
+  "source": "Florida Sunbiz",
   "signal_date": "2026-12-03",
   "company": "PLAY TECH AI INC.",
   "hq_city": "Southampton",
@@ -29,6 +48,69 @@
   ],
   "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=P26000055668",
   "signal": "New Florida filing by a company based or formed in UK"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-04",
+  "company": "MineHub Technologies Inc.",
+  "hq_city": "Vancouver",
+  "hq_country": "Canada",
+  "us_entity_state": "BRITISH COLUMBIA, CANADA",
+  "year_of_inc": "",
+  "industry": "Other Technology",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "24482",
+  "sold_usd": "24482",
+  "first_sale": "2026-11-24",
+  "phone": "(778) 373-3747",
+  "people": [
+   {
+    "name": "Vince Sorace",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Joseph Nakhla",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Guy Halford-Thompson",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Andrea Aranguren",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Troy Bullock",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Monika Russell",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1869137/000186913726000001/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
  },
  {
   "source": "SEC Form D",
@@ -73,173 +155,6 @@
   "signal": "Filed SEC Form D for its US entity (raising from US investors)"
  },
  {
-  "source": "SEC Form D",
-  "signal_date": "2026-12-02",
-  "company": "MICROMEM TECHNOLOGIES INC",
-  "hq_city": "Toronto",
-  "hq_country": "Canada",
-  "us_entity_state": "ONTARIO, CANADA",
-  "year_of_inc": "",
-  "industry": "Other Technology",
-  "revenue_range": "No Revenues",
-  "offering_usd": "105005",
-  "sold_usd": "35000",
-  "first_sale": "2026-11-24",
-  "phone": "416-364-6513",
-  "people": [
-   {
-    "name": "Joseph Fuda",
-    "roles": [
-     "Executive Officer",
-     "Director"
-    ],
-    "clarification": ""
-   },
-   {
-    "name": "Alex Dey",
-    "roles": [
-     "Director"
-    ],
-    "clarification": ""
-   },
-   {
-    "name": "Oliver Nepomuceno",
-    "roles": [
-     "Director"
-    ],
-    "clarification": ""
-   },
-   {
-    "name": "Dan Amadori",
-    "roles": [
-     "Executive Officer"
-    ],
-    "clarification": ""
-   }
-  ],
-  "filing_url": "https://www.sec.gov/Archives/edgar/data/1085921/000215192126000010/",
-  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
- },
- {
-  "source": "SEC Form D",
-  "signal_date": "2026-12-02",
-  "company": "ROCKET DOCTOR AI INC.",
-  "hq_city": "Vancouver",
-  "hq_country": "Canada",
-  "us_entity_state": "BRITISH COLUMBIA, CANADA",
-  "year_of_inc": "",
-  "industry": "Other Technology",
-  "revenue_range": "Decline to Disclose",
-  "offering_usd": "3264707",
-  "sold_usd": "1500000",
-  "first_sale": "2026-11-27",
-  "phone": "7786685980",
-  "people": [
-   {
-    "name": "Essam Hamza",
-    "roles": [
-     "Executive Officer",
-     "Director"
-    ],
-    "clarification": "Chief Executive Officer"
-   },
-   {
-    "name": "Richard Atkins",
-    "roles": [
-     "Executive Officer"
-    ],
-    "clarification": "Chief Operating Officer"
-   },
-   {
-    "name": "Kevin Peterson",
-    "roles": [
-     "Executive Officer",
-     "Director"
-    ],
-    "clarification": "Chief Medical Officer"
-   },
-   {
-    "name": "Christopher Cherry",
-    "roles": [
-     "Executive Officer",
-     "Director"
-    ],
-    "clarification": "Interim Chief Financial Officer"
-   },
-   {
-    "name": "Sean Clifford",
-    "roles": [
-     "Director"
-    ],
-    "clarification": ""
-   },
-   {
-    "name": "Andrew Zimmerman",
-    "roles": [
-     "Director"
-    ],
-    "clarification": ""
-   },
-   {
-    "name": "Kelly Pladson",
-    "roles": [
-     "Executive Officer"
-    ],
-    "clarification": "Corporate Secretary"
-   }
-  ],
-  "filing_url": "https://www.sec.gov/Archives/edgar/data/1997846/000206075526000073/",
-  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
- },
- {
-  "source": "Colorado business registry",
-  "signal_date": "2026-11-30",
-  "company": "APOLLO LIGHTING SOLUTIONS INC.",
-  "hq_city": "Calgary",
-  "hq_country": "CA",
-  "us_entity_state": "CO",
-  "entity_type": "FPC",
-  "people": [],
-  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268454423",
-  "signal": "Registered a FPC in Colorado, formed in DE"
- },
- {
-  "source": "Colorado business registry",
-  "signal_date": "2026-11-30",
-  "company": "Dorian Fund I Pagosa Springs LLC",
-  "hq_city": "Mississauga",
-  "hq_country": "CA",
-  "us_entity_state": "CO",
-  "entity_type": "DLLC",
-  "people": [],
-  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268455835",
-  "signal": "Registered a DLLC in Colorado, formed in CO"
- },
- {
-  "source": "Colorado business registry",
-  "signal_date": "2026-12-01",
-  "company": "WBCO Reunion LLC",
-  "hq_city": "Langley",
-  "hq_country": "CA",
-  "us_entity_state": "CO",
-  "entity_type": "FLLC",
-  "people": [],
-  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268459347",
-  "signal": "Registered a FLLC in Colorado, formed in DE"
- },
- {
-  "source": "Colorado business registry",
-  "signal_date": "2026-12-01",
-  "company": "Black Canyon Reinsurance Company, LTD.",
-  "hq_city": "Montrose",
-  "hq_country": "Turks and Caicos",
-  "us_entity_state": "CO",
-  "entity_type": "FLP",
-  "people": [],
-  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268466325",
-  "signal": "Registered a FLP in Colorado, formed in Turks and Caicos"
- },
- {
   "source": "Colorado business registry",
   "signal_date": "2026-12-03",
   "company": "GR Buildings LLC",
@@ -250,5 +165,29 @@
   "people": [],
   "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268475859",
   "signal": "Registered a FLLC in Colorado, formed in Colorado"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-04",
+  "company": "Black Martin LLC",
+  "hq_city": "Playa Del Carmen",
+  "hq_country": "MX",
+  "us_entity_state": "CO",
+  "entity_type": "DLLC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268479575",
+  "signal": "Registered a DLLC in Colorado, formed in CO"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-04",
+  "company": "Noisy LLP",
+  "hq_city": "London",
+  "hq_country": "GB",
+  "us_entity_state": "CO",
+  "entity_type": "DLLP",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268481227",
+  "signal": "Registered a DLLP in Colorado, formed in CO"
  }
 ]
