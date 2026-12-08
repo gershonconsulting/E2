@@ -1,6 +1,56 @@
 [
  {
   "source": "Florida Sunbiz",
+  "signal_date": "2026-12-07",
+  "company": "109 HURON ST NY SDB LLC",
+  "hq_city": "Bnei Brak (Israel)",
+  "hq_country": "ISRAEL",
+  "us_entity_state": "FL",
+  "entity_type": "FLAL",
+  "people": [
+   {
+    "name": "SDB PM LLC",
+    "roles": [
+     "AMBR"
+    ]
+   },
+   {
+    "name": "LIBERMAN            DAN",
+    "roles": [
+     "MGR"
+    ]
+   },
+   {
+    "name": "HANOKH              ISRAEL",
+    "roles": [
+     "MGR"
+    ]
+   }
+  ],
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=L26000598854",
+  "signal": "New Florida filing by a company based or formed in ISRAEL"
+ },
+ {
+  "source": "Florida Sunbiz",
+  "signal_date": "2026-12-07",
+  "company": "AGILE BRANDS MARKETING CONSULTING CORPORATION",
+  "hq_city": "Canada M4A2M2",
+  "hq_country": "CANADA",
+  "us_entity_state": "FL",
+  "entity_type": "FORP",
+  "people": [
+   {
+    "name": "DIAB                NOHA",
+    "roles": [
+     "DP"
+    ]
+   }
+  ],
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=F26000007538",
+  "signal": "New Florida filing by a company based or formed in CANADA"
+ },
+ {
+  "source": "Florida Sunbiz",
   "signal_date": "2026-12-04",
   "company": "ALDRAA UNITED CORPORATION",
   "hq_city": "Las Palmas De Gran Canaria",
@@ -17,37 +67,6 @@
   ],
   "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=P26000055983",
   "signal": "New Florida filing by a company based or formed in ES"
- },
- {
-  "source": "Florida Sunbiz",
-  "signal_date": "2026-12-03",
-  "company": "PLAY TECH AI INC.",
-  "hq_city": "Southampton",
-  "hq_country": "UK",
-  "us_entity_state": "FL",
-  "entity_type": "DOMP",
-  "people": [
-   {
-    "name": "CLARKE              PAUL",
-    "roles": [
-     "P"
-    ]
-   },
-   {
-    "name": "MOODY               JORDAN",
-    "roles": [
-     "D"
-    ]
-   },
-   {
-    "name": "WILHELMSSON         CARL-MIKAEL",
-    "roles": [
-     "D"
-    ]
-   }
-  ],
-  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=P26000055668",
-  "signal": "New Florida filing by a company based or formed in UK"
  },
  {
   "source": "SEC Form D",
@@ -113,48 +132,6 @@
   "signal": "Filed SEC Form D for its US entity (raising from US investors)"
  },
  {
-  "source": "SEC Form D",
-  "signal_date": "2026-12-03",
-  "company": "DATAMIND AUDIO LTD",
-  "hq_city": "Strathcarron",
-  "hq_country": "United Kingdom",
-  "us_entity_state": "UNITED KINGDOM",
-  "year_of_inc": "2022",
-  "industry": "Other Technology",
-  "revenue_range": "Decline to Disclose",
-  "offering_usd": "100000",
-  "sold_usd": "100000",
-  "first_sale": "2026-10-05",
-  "phone": "7701 082195",
-  "people": [
-   {
-    "name": "Catherine Stewart",
-    "roles": [
-     "Executive Officer",
-     "Director"
-    ],
-    "clarification": ""
-   },
-   {
-    "name": "Benjamin Cantil",
-    "roles": [
-     "Executive Officer",
-     "Director"
-    ],
-    "clarification": ""
-   },
-   {
-    "name": "Alexander Moore",
-    "roles": [
-     "Executive Officer"
-    ],
-    "clarification": ""
-   }
-  ],
-  "filing_url": "https://www.sec.gov/Archives/edgar/data/2167598/000216759826000001/",
-  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
- },
- {
   "source": "Colorado business registry",
   "signal_date": "2026-12-03",
   "company": "GR Buildings LLC",
@@ -189,5 +166,29 @@
   "people": [],
   "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268481227",
   "signal": "Registered a DLLP in Colorado, formed in CO"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-07",
+  "company": "Wild Goose US Inc.",
+  "hq_city": "Bolton",
+  "hq_country": "GB",
+  "us_entity_state": "CO",
+  "entity_type": "FPC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268486842",
+  "signal": "Registered a FPC in Colorado, formed in DE"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-07",
+  "company": "Optimum Wellness LLC",
+  "hq_city": "Centennial",
+  "hq_country": "Wyoming",
+  "us_entity_state": "CO",
+  "entity_type": "FLLC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268487105",
+  "signal": "Registered a FLLC in Colorado, formed in Wyoming"
  }
 ]
