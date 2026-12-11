@@ -1,78 +1,22 @@
 [
  {
   "source": "Florida Sunbiz",
-  "signal_date": "2026-12-08",
-  "company": "FARHEATER ENGINEERING INC.",
-  "hq_city": "Markham, On L3R 5B4 Canada",
+  "signal_date": "2026-12-09",
+  "company": "GONZALEZ REAL ESTATE INVESTMENT LLC",
+  "hq_city": "Riverview",
   "hq_country": "CANADA",
-  "us_entity_state": "FL",
-  "entity_type": "FORP",
-  "people": [
-   {
-    "name": "MASAELI             FARAMARZ",
-    "roles": [
-     "D"
-    ]
-   },
-   {
-    "name": "MASAELI             FARAMARZ",
-    "roles": [
-     "CEO"
-    ]
-   },
-   {
-    "name": "TAJEDDIN            FATEMEH",
-    "roles": [
-     "D"
-    ]
-   }
-  ],
-  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=F26000007593",
-  "signal": "New Florida filing by a company based or formed in CANADA"
- },
- {
-  "source": "Florida Sunbiz",
-  "signal_date": "2026-12-08",
-  "company": "MARAGUT LLC",
-  "hq_city": "Leganes",
-  "hq_country": "ES",
   "us_entity_state": "FL",
   "entity_type": "FLAL",
   "people": [
    {
-    "name": "PENA MARTINEZ       CARLOS        E",
+    "name": "GONZALEZ VELAZQUEZ  ALEX",
     "roles": [
-     "AMBR"
+     "CEO"
     ]
    }
   ],
-  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=L26000601687",
-  "signal": "New Florida filing by a company based or formed in ES"
- },
- {
-  "source": "Florida Sunbiz",
-  "signal_date": "2026-12-08",
-  "company": "AIRWALLEX DIGITAL (NETHERLANDS) B.V., INC.",
-  "hq_city": "Amsterdam, Netherlands",
-  "hq_country": "NETHERLANDS",
-  "us_entity_state": "FL",
-  "entity_type": "FORP",
-  "people": [
-   {
-    "name": "KARSTEN             RALPH",
-    "roles": [
-     "D"
-    ]
-   },
-   {
-    "name": "CHAMBERLAIN         CHRISTOS",
-    "roles": [
-     "D"
-    ]
-   }
-  ],
-  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=F26000007608",
-  "signal": "New Florida filing by a company based or formed in NETHERLANDS"
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=L26000602423",
+  "signal": "New Florida filing by a company based or formed in CANADA"
  },
  {
   "source": "Colorado business registry",
@@ -109,5 +53,29 @@
   "people": [],
   "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268493174",
   "signal": "Registered a FPC in Colorado, formed in Nevis"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-09",
+  "company": "Hylo Athletics Inc",
+  "hq_city": "London",
+  "hq_country": "GB",
+  "us_entity_state": "CO",
+  "entity_type": "FPC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268495695",
+  "signal": "Registered a FPC in Colorado, formed in DE"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-09",
+  "company": "TreePulse Inc",
+  "hq_city": "London",
+  "hq_country": "GB",
+  "us_entity_state": "CO",
+  "entity_type": "DPC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268497062",
+  "signal": "Registered a DPC in Colorado, formed in CO"
  }
 ]

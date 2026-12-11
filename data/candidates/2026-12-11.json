@@ -1,0 +1,81 @@
+[
+ {
+  "source": "Florida Sunbiz",
+  "signal_date": "2026-12-09",
+  "company": "GONZALEZ REAL ESTATE INVESTMENT LLC",
+  "hq_city": "Riverview",
+  "hq_country": "CANADA",
+  "us_entity_state": "FL",
+  "entity_type": "FLAL",
+  "people": [
+   {
+    "name": "GONZALEZ VELAZQUEZ  ALEX",
+    "roles": [
+     "CEO"
+    ]
+   }
+  ],
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=L26000602423",
+  "signal": "New Florida filing by a company based or formed in CANADA"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-07",
+  "company": "Wild Goose US Inc.",
+  "hq_city": "Bolton",
+  "hq_country": "GB",
+  "us_entity_state": "CO",
+  "entity_type": "FPC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268486842",
+  "signal": "Registered a FPC in Colorado, formed in DE"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-07",
+  "company": "Optimum Wellness LLC",
+  "hq_city": "Centennial",
+  "hq_country": "Wyoming",
+  "us_entity_state": "CO",
+  "entity_type": "FLLC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268487105",
+  "signal": "Registered a FLLC in Colorado, formed in Wyoming"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-08",
+  "company": "Investra Global Group Inc",
+  "hq_city": "Denver",
+  "hq_country": "Nevis",
+  "us_entity_state": "CO",
+  "entity_type": "FPC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268493174",
+  "signal": "Registered a FPC in Colorado, formed in Nevis"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-09",
+  "company": "Hylo Athletics Inc",
+  "hq_city": "London",
+  "hq_country": "GB",
+  "us_entity_state": "CO",
+  "entity_type": "FPC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268495695",
+  "signal": "Registered a FPC in Colorado, formed in DE"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-09",
+  "company": "TreePulse Inc",
+  "hq_city": "London",
+  "hq_country": "GB",
+  "us_entity_state": "CO",
+  "entity_type": "DPC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268497062",
+  "signal": "Registered a DPC in Colorado, formed in CO"
+ }
+]
