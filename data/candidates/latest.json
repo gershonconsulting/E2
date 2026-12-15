@@ -1,113 +1,244 @@
 [
  {
   "source": "Florida Sunbiz",
-  "signal_date": "2026-12-10",
-  "company": "FRENCH FLORIDA ESTATE LLC",
-  "hq_city": "Le Bourget",
-  "hq_country": "FR",
+  "signal_date": "2026-12-14",
+  "company": "SAFEWATCH VIDEO MONITORING INC.",
+  "hq_city": "Burnaby Bc V5J 3J1 Canada",
+  "hq_country": "CANADA",
   "us_entity_state": "FL",
-  "entity_type": "FLAL",
+  "entity_type": "FORP",
   "people": [
    {
-    "name": "PREVOST             JULIEN        D",
+    "name": "CROSSETT            ROB",
     "roles": [
-     "AMBR"
+     "D"
     ]
    },
    {
-    "name": "PREVOST             KIEN          M",
+    "name": "DHILLON             ARVIND",
     "roles": [
-     "AMBR"
+     "P"
     ]
    },
    {
-    "name": "PREVOST             KIEU          C",
+    "name": "DUGGAL              PAYAL",
     "roles": [
-     "AMBR"
+     "T"
     ]
    }
   ],
-  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=L26000604871",
-  "signal": "New Florida filing by a company based or formed in FR"
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=F26000007753",
+  "signal": "New Florida filing by a company based or formed in CANADA"
  },
  {
   "source": "Florida Sunbiz",
-  "signal_date": "2026-12-10",
-  "company": "1749 NE MIAMI CT 404 & 405 LLC",
-  "hq_city": "California",
-  "hq_country": "UK",
+  "signal_date": "2026-12-14",
+  "company": "EVI INTERNATIONAL INC.",
+  "hq_city": "Otis Orchards",
+  "hq_country": "CANADA",
+  "us_entity_state": "FL",
+  "entity_type": "FORP",
+  "people": [
+   {
+    "name": "DICKNER             ANDRE",
+    "roles": [
+     "DP"
+    ]
+   }
+  ],
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=F26000007747",
+  "signal": "New Florida filing by a company based or formed in CANADA"
+ },
+ {
+  "source": "Florida Sunbiz",
+  "signal_date": "2026-12-11",
+  "company": "SEVENRISE LLC",
+  "hq_city": "Minneola",
+  "hq_country": "TURKEY",
   "us_entity_state": "FL",
   "entity_type": "FLAL",
   "people": [
    {
-    "name": "BRANNEY             MICHAEL",
+    "name": "PEARCE              JOHN",
+    "roles": [
+     "MGR"
+    ]
+   },
+   {
+    "name": "PEARCE              SVETLANA",
     "roles": [
      "MGR"
     ]
    }
   ],
-  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=L26000605602",
-  "signal": "New Florida filing by a company based or formed in UK"
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=L26000606505",
+  "signal": "New Florida filing by a company based or formed in TURKEY"
  },
  {
-  "source": "Colorado business registry",
-  "signal_date": "2026-12-07",
-  "company": "Wild Goose US Inc.",
-  "hq_city": "Bolton",
-  "hq_country": "GB",
-  "us_entity_state": "CO",
-  "entity_type": "FPC",
-  "people": [],
-  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268486842",
-  "signal": "Registered a FPC in Colorado, formed in DE"
+  "source": "SEC Form D",
+  "signal_date": "2026-12-14",
+  "company": "Peninsula Capital Corp.",
+  "hq_city": "Toronto",
+  "hq_country": "Canada",
+  "us_entity_state": "ONTARIO, CANADA",
+  "year_of_inc": "",
+  "industry": "Other",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "6321",
+  "sold_usd": "6321",
+  "first_sale": "2026-12-07",
+  "phone": "(416) 460-7363",
+  "people": [
+   {
+    "name": "Michael Appelton",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Matthew Walker",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Michael Newman",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Paul Benazzi",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Gino Cozza",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2024844/000106299326006502/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
  },
  {
-  "source": "Colorado business registry",
-  "signal_date": "2026-12-07",
-  "company": "Optimum Wellness LLC",
-  "hq_city": "Centennial",
-  "hq_country": "Wyoming",
-  "us_entity_state": "CO",
-  "entity_type": "FLLC",
-  "people": [],
-  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268487105",
-  "signal": "Registered a FLLC in Colorado, formed in Wyoming"
+  "source": "SEC Form D",
+  "signal_date": "2026-12-11",
+  "company": "Vasco HQ Inc.",
+  "hq_city": "Montreal",
+  "hq_country": "Canada",
+  "us_entity_state": "CANADA (FEDERAL LEVEL)",
+  "year_of_inc": "2022",
+  "industry": "Other Technology",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "3000000",
+  "sold_usd": "3000000",
+  "first_sale": "2026-11-27",
+  "phone": "514-588-6136",
+  "people": [
+   {
+    "name": "Guillaume Jacquet",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Sebastien Rothlisberger",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2169651/000216965126000001/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
  },
  {
-  "source": "Colorado business registry",
-  "signal_date": "2026-12-08",
-  "company": "Investra Global Group Inc",
-  "hq_city": "Denver",
-  "hq_country": "Nevis",
-  "us_entity_state": "CO",
-  "entity_type": "FPC",
-  "people": [],
-  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268493174",
-  "signal": "Registered a FPC in Colorado, formed in Nevis"
- },
- {
-  "source": "Colorado business registry",
-  "signal_date": "2026-12-09",
-  "company": "Hylo Athletics Inc",
-  "hq_city": "London",
-  "hq_country": "GB",
-  "us_entity_state": "CO",
-  "entity_type": "FPC",
-  "people": [],
-  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268495695",
-  "signal": "Registered a FPC in Colorado, formed in DE"
- },
- {
-  "source": "Colorado business registry",
-  "signal_date": "2026-12-09",
-  "company": "TreePulse Inc",
-  "hq_city": "London",
-  "hq_country": "GB",
-  "us_entity_state": "CO",
-  "entity_type": "DPC",
-  "people": [],
-  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268497062",
-  "signal": "Registered a DPC in Colorado, formed in CO"
+  "source": "SEC Form D",
+  "signal_date": "2026-12-11",
+  "company": "Vision Marine Technologies Inc.",
+  "hq_city": "Boisbriand",
+  "hq_country": "Canada",
+  "us_entity_state": "QUEBEC, CANADA",
+  "year_of_inc": "",
+  "industry": "Other",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "349997",
+  "sold_usd": "349997",
+  "first_sale": "2026-11-30",
+  "phone": "4509517009",
+  "people": [
+   {
+    "name": "ALEXANDRE MONGEON",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "RAFFI SOSSOYAN",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "DANIEL RATHE",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "MAXIME POUDRIER",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "STEVE BARRENECHEA",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "LUISA INGARGIOLA",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "PHILIPPE COUILLARD",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "PIERRE-YVES TERRISSE",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1813783/000110465926136543/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
  },
  {
   "source": "Colorado business registry",
@@ -132,5 +263,17 @@
   "people": [],
   "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268499644",
   "signal": "Registered a FPC in Colorado, formed in DE"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-13",
+  "company": "SippingSpinners LLC",
+  "hq_city": "Missoula",
+  "hq_country": "Washington, Montana, Colorado",
+  "us_entity_state": "CO",
+  "entity_type": "FLLC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268504270",
+  "signal": "Registered a FLLC in Colorado, formed in Washington, Montana, Colorado"
  }
 ]
