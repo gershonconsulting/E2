@@ -1,0 +1,570 @@
+[
+ {
+  "source": "Florida Sunbiz",
+  "signal_date": "2026-12-15",
+  "company": "ANVACA LLC",
+  "hq_city": "Daule",
+  "hq_country": "EC",
+  "us_entity_state": "FL",
+  "entity_type": "FLAL",
+  "people": [
+   {
+    "name": "GOMEZ               WALTER",
+    "roles": [
+     "MGR"
+    ]
+   },
+   {
+    "name": "NARANJO             CARLA         I",
+    "roles": [
+     "AMBR"
+    ]
+   }
+  ],
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=L26000615885",
+  "signal": "New Florida filing by a company based or formed in EC"
+ },
+ {
+  "source": "Florida Sunbiz",
+  "signal_date": "2026-12-15",
+  "company": "STAYZE LLC",
+  "hq_city": "Ljubljana",
+  "hq_country": "SI",
+  "us_entity_state": "FL",
+  "entity_type": "FLAL",
+  "people": [
+   {
+    "name": "MAVER               NINA",
+    "roles": [
+     "AMBR"
+    ]
+   }
+  ],
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=L26000615116",
+  "signal": "New Florida filing by a company based or formed in SI"
+ },
+ {
+  "source": "Florida Sunbiz",
+  "signal_date": "2026-12-14",
+  "company": "SAFEWATCH VIDEO MONITORING INC.",
+  "hq_city": "Burnaby Bc V5J 3J1 Canada",
+  "hq_country": "CANADA",
+  "us_entity_state": "FL",
+  "entity_type": "FORP",
+  "people": [
+   {
+    "name": "CROSSETT            ROB",
+    "roles": [
+     "D"
+    ]
+   },
+   {
+    "name": "DHILLON             ARVIND",
+    "roles": [
+     "P"
+    ]
+   },
+   {
+    "name": "DUGGAL              PAYAL",
+    "roles": [
+     "T"
+    ]
+   }
+  ],
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=F26000007753",
+  "signal": "New Florida filing by a company based or formed in CANADA"
+ },
+ {
+  "source": "Florida Sunbiz",
+  "signal_date": "2026-12-14",
+  "company": "EVI INTERNATIONAL INC.",
+  "hq_city": "Otis Orchards",
+  "hq_country": "CANADA",
+  "us_entity_state": "FL",
+  "entity_type": "FORP",
+  "people": [
+   {
+    "name": "DICKNER             ANDRE",
+    "roles": [
+     "DP"
+    ]
+   }
+  ],
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=F26000007747",
+  "signal": "New Florida filing by a company based or formed in CANADA"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-15",
+  "company": "AI/ML Innovations Inc.",
+  "hq_city": "Victoria",
+  "hq_country": "Canada",
+  "us_entity_state": "BRITISH COLUMBIA, CANADA",
+  "year_of_inc": "",
+  "industry": "Other",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "14010",
+  "sold_usd": "3503",
+  "first_sale": "2026-11-30",
+  "phone": "(778) 405-0882",
+  "people": [
+   {
+    "name": "Paul Duffy",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Lynn Chapman",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Erik Suokas",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Esmat Naikyar",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Michael Diamond",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Jared Adelstein",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1311146/000106299326006542/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-15",
+  "company": "Decato Inc.",
+  "hq_city": "Yerevan",
+  "hq_country": "Armenia",
+  "us_entity_state": "DELAWARE",
+  "year_of_inc": "2026",
+  "industry": "Other Technology",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "50000",
+  "sold_usd": "50000",
+  "first_sale": "2026-11-25",
+  "phone": "1 628 283 6849",
+  "people": [
+   {
+    "name": "Aram Shakhbandaryan",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2169867/000216986726000001/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-15",
+  "company": "Dosentrx Ltd.",
+  "hq_city": "Modiin Maccabim Reut",
+  "hq_country": "Israel",
+  "us_entity_state": "ISRAEL",
+  "year_of_inc": "",
+  "industry": "Pharmaceuticals",
+  "revenue_range": "$1,000,001 - $5,000,000",
+  "offering_usd": "5000000",
+  "sold_usd": "3200000",
+  "first_sale": "2026-11-30",
+  "phone": "972 52-2890796",
+  "people": [
+   {
+    "name": "Mark Summers",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Jon Roberts",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Daniel Beck",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Gerald Lieberman",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Alan Paz",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": "Chief Technical Officer"
+   },
+   {
+    "name": "Frank Sheehy",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Liron Levi-Gabay",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": "Chief Financial Officer and General Counsel"
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2121365/000212136526000002/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-15",
+  "company": "Federated Biologics Inc.",
+  "hq_city": "Alexandria",
+  "hq_country": "Australia",
+  "us_entity_state": "DELAWARE",
+  "year_of_inc": "2026",
+  "industry": "Biotechnology",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "26819950",
+  "sold_usd": "26819950",
+  "first_sale": "2026-11-30",
+  "phone": "6175893821",
+  "people": [
+   {
+    "name": "Michael Lavner",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "George Peppou",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Archie Muirhead",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2130284/000213028426000003/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-15",
+  "company": "HotStart Holding LLC",
+  "hq_city": "Amstelveen",
+  "hq_country": "Netherlands",
+  "us_entity_state": "DELAWARE",
+  "year_of_inc": "2026",
+  "industry": "Other",
+  "revenue_range": "No Revenues",
+  "offering_usd": "2000000",
+  "sold_usd": "100000",
+  "first_sale": "2026-11-21",
+  "phone": "31623511807",
+  "people": [
+   {
+    "name": "Scott van den Berg",
+    "roles": [
+     "Executive Officer",
+     "Promoter"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2169061/000213471826000130/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-15",
+  "company": "Kenomic Inc.",
+  "hq_city": "Alcobendas",
+  "hq_country": "Spain",
+  "us_entity_state": "DELAWARE",
+  "year_of_inc": "2026",
+  "industry": "Other Technology",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "Indefinite",
+  "sold_usd": "0",
+  "first_sale": "",
+  "phone": "34 645 654 380",
+  "people": [
+   {
+    "name": "Rayco Ortega",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2169926/000216992626000001/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-15",
+  "company": "Kesmalea Therapeutics, Inc.",
+  "hq_city": "London",
+  "hq_country": "United Kingdom",
+  "us_entity_state": "DELAWARE",
+  "year_of_inc": "2026",
+  "industry": "Biotechnology",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "Indefinite",
+  "sold_usd": "0",
+  "first_sale": "",
+  "phone": "44 203 357 0042",
+  "people": [
+   {
+    "name": "Robert Johnson",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Mark Fox",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2167007/000216700726000001/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-15",
+  "company": "SIYATA PTT",
+  "hq_city": "Montreal",
+  "hq_country": "Canada",
+  "us_entity_state": "CAYMAN ISLANDS",
+  "year_of_inc": "2022",
+  "industry": "Telecommunications",
+  "revenue_range": "$5,000,001 - $25,000,000",
+  "offering_usd": "5000000",
+  "sold_usd": "525000",
+  "first_sale": "2026-11-13",
+  "phone": "(514) 500-1181",
+  "people": [
+   {
+    "name": "Marc Seelenfreund",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": "Chief Executive Officer"
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2110025/000121390026129475/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-15",
+  "company": "Vp plc",
+  "hq_city": "Harrogate",
+  "hq_country": "United Kingdom",
+  "us_entity_state": "UNITED KINGDOM",
+  "year_of_inc": "",
+  "industry": "Other",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "19527450",
+  "sold_usd": "19527450",
+  "first_sale": "2026-12-02",
+  "phone": "4407855196438",
+  "people": [
+   {
+    "name": "Alice Woodwark",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": "Chief Executive Officer"
+   },
+   {
+    "name": "Jeremy Pilkington",
+    "roles": [
+     "Director"
+    ],
+    "clarification": "Chair"
+   },
+   {
+    "name": "Keith Winstanley",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": "Chief Financial Officer"
+   },
+   {
+    "name": "Richard Smith",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Corrine Ripoche",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Ross Paterson",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Sarah Jones",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": "General Counsel and Secretary"
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1797680/000179768026000002/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-14",
+  "company": "Peninsula Capital Corp.",
+  "hq_city": "Toronto",
+  "hq_country": "Canada",
+  "us_entity_state": "ONTARIO, CANADA",
+  "year_of_inc": "",
+  "industry": "Other",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "6321",
+  "sold_usd": "6321",
+  "first_sale": "2026-12-07",
+  "phone": "(416) 460-7363",
+  "people": [
+   {
+    "name": "Michael Appelton",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Matthew Walker",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Michael Newman",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Paul Benazzi",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Gino Cozza",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2024844/000106299326006502/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-13",
+  "company": "SippingSpinners LLC",
+  "hq_city": "Missoula",
+  "hq_country": "Washington, Montana, Colorado",
+  "us_entity_state": "CO",
+  "entity_type": "FLLC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268504270",
+  "signal": "Registered a FLLC in Colorado, formed in Washington, Montana, Colorado"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-14",
+  "company": "Surerus Equipment LLC",
+  "hq_city": "Fort St. John",
+  "hq_country": "CA",
+  "us_entity_state": "CO",
+  "entity_type": "FLLC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268505037",
+  "signal": "Registered a FLLC in Colorado, formed in DE"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-14",
+  "company": "TANWEIR USA LLC, Dissolved December 14, 2026",
+  "hq_city": "Nablus",
+  "hq_country": "PS",
+  "us_entity_state": "CO",
+  "entity_type": "DLLC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268506147",
+  "signal": "Registered a DLLC in Colorado, formed in CO"
+ }
+]
