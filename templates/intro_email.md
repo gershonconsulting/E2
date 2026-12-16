@@ -13,7 +13,9 @@ When a company sets up in the US, often with an E2 visa for its founders or mana
 
 That's what Gershon Consulting does: we build your US sales pipeline without you building a US sales team. We promote your expertise to the right US buyers, start the conversations on LinkedIn, and put qualified sales meetings in your calendar. In 13 years we've done it for companies like <REFERENCE CLIENT LINE from reference_clients.json>, and our median time to a first opportunity is 7 days.
 
-Worth a 30-minute US growth call? Pick a time here: https://www.gershonconsulting.com/calendar
+If you think an organization that has helped more than 200 companies at the same stage as yours grow their business in the US over the past 13 years could help, today or in the near future, would it make sense to introduce ourselves?
+
+My calendar is open at https://www.gershonconsulting.com/calendar
 
 Best regards,
 
@@ -26,5 +28,5 @@ Second person (added 2026-11-02, Olivier: a CEO-only email gets far fewer replie
 - Their email must be verified "valid" too. If no senior person has a valid email, send to the CEO alone and greet "Hi <CEO first name>,".
 - Follow-ups are reply-all in the same thread, so the second person stays in Cc, and are addressed to both first names.
 
-Rules: "E2" must appear in the body (it does, in paragraph 2). The calendar link is exactly https://www.gershonconsulting.com/calendar. The Gmail API does not add Olivier's signature, so append signature.html yourself.
+Rules: "E2" must appear in the body (it does, in paragraph 2). The call to action is the two lines above, word for word (Olivier, 2026-12-16), and the calendar link is exactly https://www.gershonconsulting.com/calendar (linked). The Gmail API does not add Olivier's signature, so append signature.html yourself.
 Campaign code: the last line of EVERY email in this campaign (the intro AND both follow-ups) is "CC01", on its own line AFTER the signature — in both the HTML part (a small grey line, e.g. <p style="color:#999;font-size:11px">CC01</p>) and the plain-text part. Nothing goes after it. It tells Olivier the email belongs to Claude Campaign #1.
