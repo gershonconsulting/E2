@@ -44,54 +44,124 @@
   "signal": "New Florida filing by a company based or formed in SI"
  },
  {
-  "source": "Florida Sunbiz",
-  "signal_date": "2026-12-14",
-  "company": "SAFEWATCH VIDEO MONITORING INC.",
-  "hq_city": "Burnaby Bc V5J 3J1 Canada",
-  "hq_country": "CANADA",
-  "us_entity_state": "FL",
-  "entity_type": "FORP",
+  "source": "SEC Form D",
+  "signal_date": "2026-12-16",
+  "company": "Anyo Robotics Inc.",
+  "hq_city": "Singapore",
+  "hq_country": "Singapore",
+  "us_entity_state": "DELAWARE",
+  "year_of_inc": "2026",
+  "industry": "Other Technology",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "Indefinite",
+  "sold_usd": "125000",
+  "first_sale": "2026-11-30",
+  "phone": "+63 917 843 7785",
   "people": [
    {
-    "name": "CROSSETT            ROB",
+    "name": "Gabriel Dizon",
     "roles": [
-     "D"
-    ]
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ],
+    "clarification": ""
    },
    {
-    "name": "DHILLON             ARVIND",
+    "name": "Mark Kooijman",
     "roles": [
-     "P"
-    ]
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ],
+    "clarification": ""
    },
    {
-    "name": "DUGGAL              PAYAL",
+    "name": "Janna De Guzman",
     "roles": [
-     "T"
-    ]
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ],
+    "clarification": ""
    }
   ],
-  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=F26000007753",
-  "signal": "New Florida filing by a company based or formed in CANADA"
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2170372/000217037226000001/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
  },
  {
-  "source": "Florida Sunbiz",
-  "signal_date": "2026-12-14",
-  "company": "EVI INTERNATIONAL INC.",
-  "hq_city": "Otis Orchards",
-  "hq_country": "CANADA",
-  "us_entity_state": "FL",
-  "entity_type": "FORP",
+  "source": "SEC Form D",
+  "signal_date": "2026-12-16",
+  "company": "Cauldrant, Inc.",
+  "hq_city": "Madrid",
+  "hq_country": "Spain",
+  "us_entity_state": "DELAWARE",
+  "year_of_inc": "2026",
+  "industry": "Computers",
+  "revenue_range": "No Revenues",
+  "offering_usd": "300000",
+  "sold_usd": "15000",
+  "first_sale": "2026-12-02",
+  "phone": "0034610808522",
   "people": [
    {
-    "name": "DICKNER             ANDRE",
+    "name": "Reinaldo Romero",
     "roles": [
-     "DP"
-    ]
+     "Executive Officer"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Yanis Taieb",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
    }
   ],
-  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=F26000007747",
-  "signal": "New Florida filing by a company based or formed in CANADA"
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2170341/000217034126000001/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-16",
+  "company": "Wictory, Inc.",
+  "hq_city": "Vienna",
+  "hq_country": "Austria",
+  "us_entity_state": "DELAWARE",
+  "year_of_inc": "2026",
+  "industry": "Other Technology",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "520000",
+  "sold_usd": "50000",
+  "first_sale": "2026-12-01",
+  "phone": "00436601410141",
+  "people": [
+   {
+    "name": "Klaus Mueller",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": "President, Chief Executive Officer, Secretary and Chairman of the Board"
+   },
+   {
+    "name": "Markus Unterweger",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Amy Goodson",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2169681/000216968126000001/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
  },
  {
   "source": "SEC Form D",
@@ -477,61 +547,6 @@
   "signal": "Filed SEC Form D for its US entity (raising from US investors)"
  },
  {
-  "source": "SEC Form D",
-  "signal_date": "2026-12-14",
-  "company": "Peninsula Capital Corp.",
-  "hq_city": "Toronto",
-  "hq_country": "Canada",
-  "us_entity_state": "ONTARIO, CANADA",
-  "year_of_inc": "",
-  "industry": "Other",
-  "revenue_range": "Decline to Disclose",
-  "offering_usd": "6321",
-  "sold_usd": "6321",
-  "first_sale": "2026-12-07",
-  "phone": "(416) 460-7363",
-  "people": [
-   {
-    "name": "Michael Appelton",
-    "roles": [
-     "Executive Officer",
-     "Director"
-    ],
-    "clarification": ""
-   },
-   {
-    "name": "Matthew Walker",
-    "roles": [
-     "Executive Officer"
-    ],
-    "clarification": ""
-   },
-   {
-    "name": "Michael Newman",
-    "roles": [
-     "Director"
-    ],
-    "clarification": ""
-   },
-   {
-    "name": "Paul Benazzi",
-    "roles": [
-     "Director"
-    ],
-    "clarification": ""
-   },
-   {
-    "name": "Gino Cozza",
-    "roles": [
-     "Director"
-    ],
-    "clarification": ""
-   }
-  ],
-  "filing_url": "https://www.sec.gov/Archives/edgar/data/2024844/000106299326006502/",
-  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
- },
- {
   "source": "Colorado business registry",
   "signal_date": "2026-12-13",
   "company": "SippingSpinners LLC",
@@ -566,5 +581,29 @@
   "people": [],
   "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268506147",
   "signal": "Registered a DLLC in Colorado, formed in CO"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-16",
+  "company": "Margineer LLC",
+  "hq_city": "Stockholm",
+  "hq_country": "SE",
+  "us_entity_state": "CO",
+  "entity_type": "DLLC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268511951",
+  "signal": "Registered a DLLC in Colorado, formed in CO"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-16",
+  "company": "Gutenberg Field Services LLC",
+  "hq_city": "Vancouver",
+  "hq_country": "CA",
+  "us_entity_state": "CO",
+  "entity_type": "FLLC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268513964",
+  "signal": "Registered a FLLC in Colorado, formed in DE"
  }
 ]
