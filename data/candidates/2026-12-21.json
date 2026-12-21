@@ -1,0 +1,325 @@
+[
+ {
+  "source": "Florida Sunbiz",
+  "signal_date": "2026-12-17",
+  "company": "DURU GLOBAL LLC",
+  "hq_city": "Narbonne",
+  "hq_country": "FR",
+  "us_entity_state": "FL",
+  "entity_type": "FLAL",
+  "people": [
+   {
+    "name": "DURU                MELISANDE",
+    "roles": [
+     "AMBR"
+    ]
+   },
+   {
+    "name": "DURU HOLDING",
+    "roles": [
+     "AMBR"
+    ]
+   }
+  ],
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=L26000619924",
+  "signal": "New Florida filing by a company based or formed in FR"
+ },
+ {
+  "source": "Florida Sunbiz",
+  "signal_date": "2026-12-17",
+  "company": "INVESTARRACO CORP",
+  "hq_city": "Reus",
+  "hq_country": "ES",
+  "us_entity_state": "FL",
+  "entity_type": "DOMP",
+  "people": [
+   {
+    "name": "SOTO MORRENO        JOSE          F",
+    "roles": [
+     "P"
+    ]
+   }
+  ],
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=P26000057894",
+  "signal": "New Florida filing by a company based or formed in ES"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-18",
+  "company": "Uploading Lab, Inc.",
+  "hq_city": "Espoo",
+  "hq_country": "Finland",
+  "us_entity_state": "DELAWARE",
+  "year_of_inc": "2026",
+  "industry": "Biotechnology",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "800000",
+  "sold_usd": "100000",
+  "first_sale": "2026-12-02",
+  "phone": "358504381873",
+  "people": [
+   {
+    "name": "Robin Gustafsson",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ],
+    "clarification": "President and Chief Executive Officer"
+   },
+   {
+    "name": "Henrik Mikkonen",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ],
+    "clarification": "Secretary"
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2171065/000217106526000001/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-18",
+  "company": "Vision Marine Technologies Inc.",
+  "hq_city": "Boisbriand",
+  "hq_country": "Canada",
+  "us_entity_state": "QUEBEC, CANADA",
+  "year_of_inc": "",
+  "industry": "Other",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "620787",
+  "sold_usd": "620787",
+  "first_sale": "2026-12-14",
+  "phone": "4509517009",
+  "people": [
+   {
+    "name": "ALEXANDRE MONGEON",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "RAFFI SOSSOYAN",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "DANIEL RATHE",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "MAXIME POUDRIER",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "STEVE BARRENECHEA",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "LUISA INGARGIOLA",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "PHILIPPE COUILLARD",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "PIERRE-YVES TERRISSE",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1813783/000110465926139181/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-17",
+  "company": "SPECIFIC BIOLOGICS INC",
+  "hq_city": "Toronto",
+  "hq_country": "Canada",
+  "us_entity_state": "ONTARIO, CANADA",
+  "year_of_inc": "",
+  "industry": "Biotechnology",
+  "revenue_range": "No Revenues",
+  "offering_usd": "7499999",
+  "sold_usd": "3749999",
+  "first_sale": "2026-10-27",
+  "phone": "647-773-4591",
+  "people": [
+   {
+    "name": "Brent Stead",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Paul Alloway",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Brad Geddes",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Richard Glickman",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Paul Hastings",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Ben Scruggs",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Jamie Stiff",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Nikhil Thatte",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Parimal Nathwani",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2168693/000153949726003354/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-16",
+  "company": "Margineer LLC",
+  "hq_city": "Stockholm",
+  "hq_country": "SE",
+  "us_entity_state": "CO",
+  "entity_type": "DLLC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268511951",
+  "signal": "Registered a DLLC in Colorado, formed in CO"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-16",
+  "company": "Gutenberg Field Services LLC",
+  "hq_city": "Vancouver",
+  "hq_country": "CA",
+  "us_entity_state": "CO",
+  "entity_type": "FLLC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268513964",
+  "signal": "Registered a FLLC in Colorado, formed in DE"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-17",
+  "company": "Art Works Limited",
+  "hq_city": "Montbernard",
+  "hq_country": "FR",
+  "us_entity_state": "CO",
+  "entity_type": "DLLC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268516053",
+  "signal": "Registered a DLLC in Colorado, formed in CO"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-17",
+  "company": "Argeta Limited",
+  "hq_city": "Montbernard",
+  "hq_country": "FR",
+  "us_entity_state": "CO",
+  "entity_type": "DLLC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268516109",
+  "signal": "Registered a DLLC in Colorado, formed in CO"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-17",
+  "company": "OCTOPUS ELECTROVERSE LIMITED",
+  "hq_city": "London",
+  "hq_country": "United Kingdom",
+  "us_entity_state": "CO",
+  "entity_type": "FPC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268517846",
+  "signal": "Registered a FPC in Colorado, formed in United Kingdom"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-18",
+  "company": "GK Jim Holdings US Inc.",
+  "hq_city": "Okotoks",
+  "hq_country": "CA",
+  "us_entity_state": "CO",
+  "entity_type": "DPC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268519083",
+  "signal": "Registered a DPC in Colorado, formed in CO"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-18",
+  "company": "Antler Management, LLC",
+  "hq_city": "Colorado Springs",
+  "hq_country": "Wyoming",
+  "us_entity_state": "CO",
+  "entity_type": "FLLC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268520580",
+  "signal": "Registered a FLLC in Colorado, formed in Wyoming"
+ }
+]
