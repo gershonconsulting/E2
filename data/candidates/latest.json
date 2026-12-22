@@ -1,47 +1,22 @@
 [
  {
   "source": "Florida Sunbiz",
-  "signal_date": "2026-12-17",
-  "company": "DURU GLOBAL LLC",
-  "hq_city": "Narbonne",
-  "hq_country": "FR",
+  "signal_date": "2026-12-21",
+  "company": "TEPALOGIC LLC",
+  "hq_city": "Magurele",
+  "hq_country": "RO",
   "us_entity_state": "FL",
   "entity_type": "FLAL",
   "people": [
    {
-    "name": "DURU                MELISANDE",
-    "roles": [
-     "AMBR"
-    ]
-   },
-   {
-    "name": "DURU HOLDING",
+    "name": "POPA                IULIAN",
     "roles": [
      "AMBR"
     ]
    }
   ],
-  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=L26000619924",
-  "signal": "New Florida filing by a company based or formed in FR"
- },
- {
-  "source": "Florida Sunbiz",
-  "signal_date": "2026-12-17",
-  "company": "INVESTARRACO CORP",
-  "hq_city": "Reus",
-  "hq_country": "ES",
-  "us_entity_state": "FL",
-  "entity_type": "DOMP",
-  "people": [
-   {
-    "name": "SOTO MORRENO        JOSE          F",
-    "roles": [
-     "P"
-    ]
-   }
-  ],
-  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=P26000057894",
-  "signal": "New Florida filing by a company based or formed in ES"
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=L26000621458",
+  "signal": "New Florida filing by a company based or formed in RO"
  },
  {
   "source": "SEC Form D",
@@ -157,112 +132,6 @@
   "signal": "Filed SEC Form D for its US entity (raising from US investors)"
  },
  {
-  "source": "SEC Form D",
-  "signal_date": "2026-12-17",
-  "company": "SPECIFIC BIOLOGICS INC",
-  "hq_city": "Toronto",
-  "hq_country": "Canada",
-  "us_entity_state": "ONTARIO, CANADA",
-  "year_of_inc": "",
-  "industry": "Biotechnology",
-  "revenue_range": "No Revenues",
-  "offering_usd": "7499999",
-  "sold_usd": "3749999",
-  "first_sale": "2026-10-27",
-  "phone": "647-773-4591",
-  "people": [
-   {
-    "name": "Brent Stead",
-    "roles": [
-     "Executive Officer"
-    ],
-    "clarification": ""
-   },
-   {
-    "name": "Paul Alloway",
-    "roles": [
-     "Executive Officer"
-    ],
-    "clarification": ""
-   },
-   {
-    "name": "Brad Geddes",
-    "roles": [
-     "Executive Officer"
-    ],
-    "clarification": ""
-   },
-   {
-    "name": "Richard Glickman",
-    "roles": [
-     "Director"
-    ],
-    "clarification": ""
-   },
-   {
-    "name": "Paul Hastings",
-    "roles": [
-     "Director"
-    ],
-    "clarification": ""
-   },
-   {
-    "name": "Ben Scruggs",
-    "roles": [
-     "Director"
-    ],
-    "clarification": ""
-   },
-   {
-    "name": "Jamie Stiff",
-    "roles": [
-     "Director"
-    ],
-    "clarification": ""
-   },
-   {
-    "name": "Nikhil Thatte",
-    "roles": [
-     "Director"
-    ],
-    "clarification": ""
-   },
-   {
-    "name": "Parimal Nathwani",
-    "roles": [
-     "Director"
-    ],
-    "clarification": ""
-   }
-  ],
-  "filing_url": "https://www.sec.gov/Archives/edgar/data/2168693/000153949726003354/",
-  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
- },
- {
-  "source": "Colorado business registry",
-  "signal_date": "2026-12-16",
-  "company": "Margineer LLC",
-  "hq_city": "Stockholm",
-  "hq_country": "SE",
-  "us_entity_state": "CO",
-  "entity_type": "DLLC",
-  "people": [],
-  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268511951",
-  "signal": "Registered a DLLC in Colorado, formed in CO"
- },
- {
-  "source": "Colorado business registry",
-  "signal_date": "2026-12-16",
-  "company": "Gutenberg Field Services LLC",
-  "hq_city": "Vancouver",
-  "hq_country": "CA",
-  "us_entity_state": "CO",
-  "entity_type": "FLLC",
-  "people": [],
-  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268513964",
-  "signal": "Registered a FLLC in Colorado, formed in DE"
- },
- {
   "source": "Colorado business registry",
   "signal_date": "2026-12-17",
   "company": "Art Works Limited",
@@ -321,5 +190,29 @@
   "people": [],
   "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268520580",
   "signal": "Registered a FLLC in Colorado, formed in Wyoming"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-21",
+  "company": "dfsf lgfov LLC",
+  "hq_city": "Tiburon",
+  "hq_country": "DE",
+  "us_entity_state": "CO",
+  "entity_type": "DLLC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268525371",
+  "signal": "Registered a DLLC in Colorado, formed in CO"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-21",
+  "company": "Magnetic Spectrum Inc",
+  "hq_city": "Norcross",
+  "hq_country": "Georgia",
+  "us_entity_state": "CO",
+  "entity_type": "FPC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268526458",
+  "signal": "Registered a FPC in Colorado, formed in Georgia"
  }
 ]
