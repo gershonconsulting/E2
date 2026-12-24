@@ -202,30 +202,6 @@
  },
  {
   "source": "Colorado business registry",
-  "signal_date": "2026-12-18",
-  "company": "GK Jim Holdings US Inc.",
-  "hq_city": "Okotoks",
-  "hq_country": "CA",
-  "us_entity_state": "CO",
-  "entity_type": "DPC",
-  "people": [],
-  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268519083",
-  "signal": "Registered a DPC in Colorado, formed in CO"
- },
- {
-  "source": "Colorado business registry",
-  "signal_date": "2026-12-18",
-  "company": "Antler Management, LLC",
-  "hq_city": "Colorado Springs",
-  "hq_country": "Wyoming",
-  "us_entity_state": "CO",
-  "entity_type": "FLLC",
-  "people": [],
-  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268520580",
-  "signal": "Registered a FLLC in Colorado, formed in Wyoming"
- },
- {
-  "source": "Colorado business registry",
   "signal_date": "2026-12-21",
   "company": "dfsf lgfov LLC",
   "hq_city": "Tiburon",
@@ -259,5 +235,17 @@
   "people": [],
   "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268529754",
   "signal": "Registered a DLLC in Colorado, formed in CO"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-23",
+  "company": "Aeterna Group, Inc.",
+  "hq_city": "Toronto",
+  "hq_country": "CA",
+  "us_entity_state": "CO",
+  "entity_type": "FPC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268542959",
+  "signal": "Registered a FPC in Colorado, formed in OH"
  }
 ]
