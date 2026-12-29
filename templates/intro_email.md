@@ -17,7 +17,7 @@ If you think an organization that has helped more than 200 companies at the same
 
 My calendar is open at https://www.gershonconsulting.com/calendar
 
-Best regards,
+Speak with you soon,
 
 <signature.html (HTML part) / signature.txt (plain-text part)>
 
@@ -28,5 +28,5 @@ Second person (added 2026-11-02, Olivier: a CEO-only email gets far fewer replie
 - Their email must be verified "valid" too. If no senior person has a valid email, send to the CEO alone and greet "Hi <CEO first name>,".
 - Follow-ups are reply-all in the same thread, so the second person stays in Cc, and are addressed to both first names.
 
-Rules: "E2" must appear in the body (it does, in paragraph 2). The call to action is the two lines above, word for word (Olivier, 2026-12-16), and the calendar link is exactly https://www.gershonconsulting.com/calendar (linked). The Gmail API does not add Olivier's signature, so append signature.html yourself.
+Rules: "E2" must appear in the body (it does, in paragraph 2). The closing is the three lines above (question, calendar line, "Speak with you soon,"), word for word: Olivier, 2026-12-29, the single closing for every Gershon campaign, and the calendar link is exactly https://www.gershonconsulting.com/calendar (linked). The Gmail API does not add Olivier's signature, so append signature.html yourself.
 Campaign code: the last line of EVERY email in this campaign (the intro AND both follow-ups) is "CC01", on its own line AFTER the signature — in both the HTML part (a small grey line, e.g. <p style="color:#999;font-size:11px">CC01</p>) and the plain-text part. Nothing goes after it. It tells Olivier the email belongs to Claude Campaign #1.
