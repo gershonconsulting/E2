@@ -1,6 +1,25 @@
 [
  {
   "source": "Florida Sunbiz",
+  "signal_date": "2026-12-29",
+  "company": "ZEN LOGISTICS USA LLC",
+  "hq_city": "Palma",
+  "hq_country": "ES",
+  "us_entity_state": "FL",
+  "entity_type": "FLAL",
+  "people": [
+   {
+    "name": "ZEN LOGISTICS IBERIA, S.L.",
+    "roles": [
+     "MGR"
+    ]
+   }
+  ],
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=L26000627018",
+  "signal": "New Florida filing by a company based or formed in ES"
+ },
+ {
+  "source": "Florida Sunbiz",
   "signal_date": "2026-12-28",
   "company": "NON EGO LLC",
   "hq_city": "Hernandarias",
@@ -174,17 +193,5 @@
   ],
   "filing_url": "https://www.sec.gov/Archives/edgar/data/2172205/000217220526000001/",
   "signal": "Filed SEC Form D for its US entity (raising from US investors)"
- },
- {
-  "source": "Colorado business registry",
-  "signal_date": "2026-12-24",
-  "company": "Choupik LLC",
-  "hq_city": "Casablanca",
-  "hq_country": "MA",
-  "us_entity_state": "CO",
-  "entity_type": "DLLC",
-  "people": [],
-  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268554080",
-  "signal": "Registered a DLLC in Colorado, formed in CO"
  }
 ]

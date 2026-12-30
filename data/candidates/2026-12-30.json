@@ -1,0 +1,197 @@
+[
+ {
+  "source": "Florida Sunbiz",
+  "signal_date": "2026-12-29",
+  "company": "ZEN LOGISTICS USA LLC",
+  "hq_city": "Palma",
+  "hq_country": "ES",
+  "us_entity_state": "FL",
+  "entity_type": "FLAL",
+  "people": [
+   {
+    "name": "ZEN LOGISTICS IBERIA, S.L.",
+    "roles": [
+     "MGR"
+    ]
+   }
+  ],
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=L26000627018",
+  "signal": "New Florida filing by a company based or formed in ES"
+ },
+ {
+  "source": "Florida Sunbiz",
+  "signal_date": "2026-12-28",
+  "company": "NON EGO LLC",
+  "hq_city": "Hernandarias",
+  "hq_country": "PY",
+  "us_entity_state": "FL",
+  "entity_type": "FLAL",
+  "people": [
+   {
+    "name": "KENT                JAVIER",
+    "roles": [
+     "AMBR"
+    ]
+   }
+  ],
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=L26000625732",
+  "signal": "New Florida filing by a company based or formed in PY"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-28",
+  "company": "Enthos Circular Feed Technologies, Inc.",
+  "hq_city": "Bucaramanga",
+  "hq_country": "Colombia",
+  "us_entity_state": "DELAWARE",
+  "year_of_inc": "",
+  "industry": "Manufacturing",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "750000",
+  "sold_usd": "250000",
+  "first_sale": "2026-12-10",
+  "phone": "00573165279008",
+  "people": [
+   {
+    "name": "Florentino Torres Meneses",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Larsen Mettler",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Francisco Saraiva Gomes",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "David Juracich",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Andreas Grimminger",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Luis Mendez Dupont",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1995349/000199534926000005/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-28",
+  "company": "Pinakes Ltd",
+  "hq_city": "Edinburgh",
+  "hq_country": "United Kingdom",
+  "us_entity_state": "UNITED KINGDOM",
+  "year_of_inc": "2025",
+  "industry": "Other Technology",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "213752",
+  "sold_usd": "213752",
+  "first_sale": "2026-10-28",
+  "phone": "4153983773",
+  "people": [
+   {
+    "name": "Chris Giotis",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Richard Grisenthwaite",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Lawrence Lundy-Bryan",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Alex Serb",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2171239/000217123926000001/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-28",
+  "company": "Substrate Biotechnologies Inc.",
+  "hq_city": "London",
+  "hq_country": "United Kingdom",
+  "us_entity_state": "DELAWARE",
+  "year_of_inc": "2026",
+  "industry": "Biotechnology",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "38414214",
+  "sold_usd": "38414214",
+  "first_sale": "2026-12-11",
+  "phone": "929-301-3039",
+  "people": [
+   {
+    "name": "Anna Huyghues-Despointes",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": "Co-Founder"
+   },
+   {
+    "name": "Oliver Hoy",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": "Co-Founder"
+   },
+   {
+    "name": "Mostafa ElSayed",
+    "roles": [
+     "Director"
+    ],
+    "clarification": "Co-Founder"
+   },
+   {
+    "name": "Jacob Vogelstein",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2172205/000217220526000001/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ }
+]
