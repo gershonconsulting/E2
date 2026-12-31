@@ -1,0 +1,216 @@
+[
+ {
+  "source": "Florida Sunbiz",
+  "signal_date": "2026-12-30",
+  "company": "CWPG INC.",
+  "hq_city": "London",
+  "hq_country": "UK",
+  "us_entity_state": "FL",
+  "entity_type": "DOMP",
+  "people": [
+   {
+    "name": "WOLF                OREN",
+    "roles": [
+     "SPDT"
+    ]
+   }
+  ],
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=P26000058800",
+  "signal": "New Florida filing by a company based or formed in UK"
+ },
+ {
+  "source": "Florida Sunbiz",
+  "signal_date": "2026-12-29",
+  "company": "ZEN LOGISTICS USA LLC",
+  "hq_city": "Palma",
+  "hq_country": "ES",
+  "us_entity_state": "FL",
+  "entity_type": "FLAL",
+  "people": [
+   {
+    "name": "ZEN LOGISTICS IBERIA, S.L.",
+    "roles": [
+     "MGR"
+    ]
+   }
+  ],
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=L26000627018",
+  "signal": "New Florida filing by a company based or formed in ES"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-29",
+  "company": "Bancar Technologies Ltd",
+  "hq_city": "Manchester",
+  "hq_country": "United Kingdom",
+  "us_entity_state": "UNITED KINGDOM",
+  "year_of_inc": "",
+  "industry": "Other Technology",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "9999587",
+  "sold_usd": "9999587",
+  "first_sale": "2026-12-18",
+  "phone": "1-212-837-6000",
+  "people": [
+   {
+    "name": "Pierpaolo Barbieri",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Niall Ferguson",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Gary Litt",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Diego Dayenoff",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Danying Ma",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Isaac Lee",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Juan Franck",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Nazim Dr. Cetin",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1754481/000114036126049755/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-29",
+  "company": "Green Data Center Real Estate Inc.",
+  "hq_city": "Toronto",
+  "hq_country": "Canada",
+  "us_entity_state": "BRITISH COLUMBIA, CANADA",
+  "year_of_inc": "",
+  "industry": "Other",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "250000",
+  "sold_usd": "250000",
+  "first_sale": "2026-12-14",
+  "phone": "778-995-0005",
+  "people": [
+   {
+    "name": "Jason Bak",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2140404/000214040426000009/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-29",
+  "company": "Ramrod B.V.",
+  "hq_city": "Hamburg",
+  "hq_country": "Germany",
+  "us_entity_state": "NETHERLANDS",
+  "year_of_inc": "2026",
+  "industry": "Other Technology",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "281480",
+  "sold_usd": "35185",
+  "first_sale": "2026-06-30",
+  "phone": "49-1744133333",
+  "people": [
+   {
+    "name": "Paul Kaden",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Mirko Knappe",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Darryl Cardey",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Michael Kott",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Konstantin Lichtenwald",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "Lisa Thompson",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2171929/000217192926000001/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-30",
+  "company": "Understory Studios LLC",
+  "hq_city": "Denver",
+  "hq_country": "CO",
+  "us_entity_state": "CO",
+  "entity_type": "DLLC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268586130",
+  "signal": "Registered a DLLC in Colorado, formed in CO"
+ }
+]
