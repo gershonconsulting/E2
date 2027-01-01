@@ -1,0 +1,102 @@
+[
+ {
+  "source": "Florida Sunbiz",
+  "signal_date": "2026-12-30",
+  "company": "CWPG INC.",
+  "hq_city": "London",
+  "hq_country": "UK",
+  "us_entity_state": "FL",
+  "entity_type": "DOMP",
+  "people": [
+   {
+    "name": "WOLF                OREN",
+    "roles": [
+     "SPDT"
+    ]
+   }
+  ],
+  "filing_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber?documentNumber=P26000058800",
+  "signal": "New Florida filing by a company based or formed in UK"
+ },
+ {
+  "source": "SEC Form D",
+  "signal_date": "2026-12-31",
+  "company": "Route1 Inc.",
+  "hq_city": "Toronto",
+  "hq_country": "Canada",
+  "us_entity_state": "ONTARIO, CANADA",
+  "year_of_inc": "",
+  "industry": "Other",
+  "revenue_range": "Decline to Disclose",
+  "offering_usd": "246210",
+  "sold_usd": "59826",
+  "first_sale": "2026-12-17",
+  "phone": "416-848-8391",
+  "people": [
+   {
+    "name": "TONY BUSSERI",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "JOHN MARINO",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "TOM PARK",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "LOUIS TALLARINI",
+    "roles": [
+     "Director"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "DAN FUCCELLO",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "PETER CHODOS",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   },
+   {
+    "name": "JERRY IWANSKI",
+    "roles": [
+     "Executive Officer"
+    ],
+    "clarification": ""
+   }
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1736289/000173628926000002/",
+  "signal": "Filed SEC Form D for its US entity (raising from US investors)"
+ },
+ {
+  "source": "Colorado business registry",
+  "signal_date": "2026-12-30",
+  "company": "Understory Studios LLC",
+  "hq_city": "Denver",
+  "hq_country": "CO",
+  "us_entity_state": "CO",
+  "entity_type": "DLLC",
+  "people": [],
+  "filing_url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&masterFileId=20268586130",
+  "signal": "Registered a DLLC in Colorado, formed in CO"
+ }
+]
