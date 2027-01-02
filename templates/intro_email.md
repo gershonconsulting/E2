@@ -28,5 +28,7 @@ Second person (added 2026-11-02, Olivier: a CEO-only email gets far fewer replie
 - Their email must be verified "valid" too. If no senior person has a valid email, send to the CEO alone and greet "Hi <CEO first name>,".
 - Follow-ups are reply-all in the same thread, so the second person stays in Cc, and are addressed to both first names.
 
+Company mailbox (Olivier, 2027-01-02, pick 1271): when the email goes to a general address (info@, contact@, support@...), the text stays exactly the same. Never write "I could not find a direct address for you", "I am writing to the company mailbox" or "Please pass this on". Each first name appears once, in the greeting only; the next sentence starts with the signal.
+
 Rules: "E2" must appear in the body (it does, in paragraph 2). The closing is the three lines above (question, calendar line, "Speak with you soon,"), word for word: Olivier, 2026-12-29, the single closing for every Gershon campaign, and the calendar link is exactly https://www.gershonconsulting.com/calendar (linked). The Gmail API does not add Olivier's signature, so append signature.html yourself.
 Campaign code: the last line of EVERY email in this campaign (the intro AND both follow-ups) is "CC01", on its own line AFTER the signature — in both the HTML part (a small grey line, e.g. <p style="color:#999;font-size:11px">CC01</p>) and the plain-text part. Nothing goes after it. It tells Olivier the email belongs to Claude Campaign #1.
